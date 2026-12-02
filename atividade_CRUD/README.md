@@ -105,7 +105,9 @@ Minha gata tem esse nome em homenagem à Daenerys, então tive que trazer ela pr
 
 **Mhysa, da Casa Gimenez**, "Melhor gatinha do mundo".
 
-  ![Mhysa](evidencias/mhysa.jpg)
+  ![Mhysa](evidencias/mhysa.png)
+
+ps: foi extremamente difícil escolher apenas uma foto!
 
 
 
